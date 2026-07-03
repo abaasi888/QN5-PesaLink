@@ -1,0 +1,60 @@
+# Compiled Java files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build directories
+/target/
+/build/
+/bin/
+/out/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.nbproject/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.swp
+*.swo
+
+# Database files
+*.db
+*.sqlite
+*.mdb
+*.accdb
+
+# Credentials
+.env
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Personal notes
+*.txt
+!README.md
+notes/
+temp/
+
+# Version control
+.git/
+.svn/
+.CVS/
